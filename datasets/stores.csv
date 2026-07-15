@@ -1,0 +1,51 @@
+store_id,city,state,store_size
+ST-001,New York,NY,Large
+ST-002,Chicago,IL,Small
+ST-003,Los Angeles,CA,Small
+ST-004,Houston,TX,Small
+ST-005,San Diego,CA,Medium
+ST-006,Houston,TX,Small
+ST-007,Dallas,TX,Medium
+ST-008,Philadelphia,PA,Small
+ST-009,Houston,TX,Medium
+ST-010,Dallas,TX,Large
+ST-011,Houston,TX,Large
+ST-012,Los Angeles,CA,Small
+ST-013,New York,NY,Medium
+ST-014,San Diego,CA,Small
+ST-015,Chicago,IL,Small
+ST-016,Chicago,IL,Medium
+ST-017,San Antonio,TX,Small
+ST-018,Los Angeles,CA,Small
+ST-019,Phoenix,AZ,Small
+ST-020,San Antonio,TX,Small
+ST-021,Philadelphia,PA,Small
+ST-022,Los Angeles,CA,Small
+ST-023,New York,NY,Small
+ST-024,New York,NY,Medium
+ST-025,Houston,TX,Large
+ST-026,San Antonio,TX,Large
+ST-027,Houston,TX,Medium
+ST-028,Los Angeles,CA,Medium
+ST-029,Philadelphia,PA,Medium
+ST-030,Phoenix,AZ,Medium
+ST-031,San Jose,CA,Medium
+ST-032,San Diego,CA,Medium
+ST-033,New York,NY,Small
+ST-034,Dallas,TX,Small
+ST-035,San Jose,CA,Medium
+ST-036,San Jose,CA,Medium
+ST-037,New York,NY,Medium
+ST-038,Chicago,IL,Flagship
+ST-039,San Jose,CA,Medium
+ST-040,New York,NY,Medium
+ST-041,New York,NY,Medium
+ST-042,New York,NY,Small
+ST-043,New York,NY,Large
+ST-044,Chicago,IL,Small
+ST-045,Houston,TX,Small
+ST-046,Houston,TX,Large
+ST-047,Los Angeles,CA,Medium
+ST-048,Phoenix,AZ,Large
+ST-049,Los Angeles,CA,Medium
+ST-050,San Diego,CA,Small

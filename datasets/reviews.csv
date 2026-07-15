@@ -1,0 +1,301 @@
+review_id,product_id,rating,text
+REV-00001,PROD-082,4,Very satisfied with my purchase. Fast delivery too!
+REV-00002,PROD-071,4,"Nice floral notes, lasts all day long."
+REV-00003,PROD-125,5,"Great value for money, highly recommended."
+REV-00004,PROD-060,1,Disappointed with the delivery time. It took weeks to arrive.
+REV-00005,PROD-031,2,Order delayed. The customer service said it was out of stock.
+REV-00006,PROD-018,1,Overpriced for this quality. Smells like a cheap copy.
+REV-00007,PROD-138,1,Smell doesn't last for more than an hour. Waste of luxury money.
+REV-00008,PROD-008,2,"It's okay, but nothing special."
+REV-00009,PROD-079,4,"Great value for money, highly recommended."
+REV-00010,PROD-001,4,"Great value for money, highly recommended."
+REV-00011,PROD-036,5,Amazing fragrance! Smells absolutely premium.
+REV-00012,PROD-057,1,Overpriced for this quality. Smells like a cheap copy.
+REV-00013,PROD-134,5,"Great value for money, highly recommended."
+REV-00014,PROD-024,5,"Love this scent, perfect for everyday use."
+REV-00015,PROD-113,5,Very satisfied with my purchase. Fast delivery too!
+REV-00016,PROD-092,5,"Great value for money, highly recommended."
+REV-00017,PROD-051,5,Very satisfied with my purchase. Fast delivery too!
+REV-00018,PROD-134,1,Product is good but shipping took forever.
+REV-00019,PROD-128,4,Amazing fragrance! Smells absolutely premium.
+REV-00020,PROD-014,2,"Bad logistics, package arrived very late."
+REV-00021,PROD-127,2,Product is good but shipping took forever.
+REV-00022,PROD-044,2,Stock shortage made me wait for 2 weeks.
+REV-00023,PROD-079,4,Will definitely buy this again. Beautiful packaging.
+REV-00024,PROD-034,2,Not worth the premium cost. Very disappointed.
+REV-00025,PROD-122,1,Smell doesn't last for more than an hour. Waste of luxury money.
+REV-00026,PROD-051,5,Will definitely buy this again. Beautiful packaging.
+REV-00027,PROD-008,4,Amazing fragrance! Smells absolutely premium.
+REV-00028,PROD-131,4,Very satisfied with my purchase. Fast delivery too!
+REV-00029,PROD-147,1,"The 40% discount seemed like a pricing trick, not worth it."
+REV-00030,PROD-122,4,"Great value for money, highly recommended."
+REV-00031,PROD-034,2,Overpriced for this quality. Smells like a cheap copy.
+REV-00032,PROD-084,4,"Nice floral notes, lasts all day long."
+REV-00033,PROD-104,1,Order delayed. The customer service said it was out of stock.
+REV-00034,PROD-120,5,"Great value for money, highly recommended."
+REV-00035,PROD-133,5,"Love this scent, perfect for everyday use."
+REV-00036,PROD-028,1,Extremely delayed delivery! Still waiting after 10 days.
+REV-00037,PROD-108,5,Very satisfied with my purchase. Fast delivery too!
+REV-00038,PROD-126,2,Stock shortage made me wait for 2 weeks.
+REV-00039,PROD-084,1,Not worth the premium cost. Very disappointed.
+REV-00040,PROD-046,4,Will definitely buy this again. Beautiful packaging.
+REV-00041,PROD-046,2,Disappointed with the delivery time. It took weeks to arrive.
+REV-00042,PROD-110,1,"The 40% discount seemed like a pricing trick, not worth it."
+REV-00043,PROD-014,2,Product is good but shipping took forever.
+REV-00044,PROD-099,2,"Bad logistics, package arrived very late."
+REV-00045,PROD-120,4,"Love this scent, perfect for everyday use."
+REV-00046,PROD-027,4,Very satisfied with my purchase. Fast delivery too!
+REV-00047,PROD-047,1,"Bad logistics, package arrived very late."
+REV-00048,PROD-011,1,Received with a damaged box and leaked bottle.
+REV-00049,PROD-108,4,Amazing fragrance! Smells absolutely premium.
+REV-00050,PROD-134,5,Amazing fragrance! Smells absolutely premium.
+REV-00051,PROD-028,4,Amazing fragrance! Smells absolutely premium.
+REV-00052,PROD-131,1,"It's okay, but nothing special."
+REV-00053,PROD-017,2,Stock shortage made me wait for 2 weeks.
+REV-00054,PROD-091,4,"Great value for money, highly recommended."
+REV-00055,PROD-017,1,Extremely delayed delivery! Still waiting after 10 days.
+REV-00056,PROD-142,5,Very satisfied with my purchase. Fast delivery too!
+REV-00057,PROD-076,2,Order delayed. The customer service said it was out of stock.
+REV-00058,PROD-127,1,Product is good but shipping took forever.
+REV-00059,PROD-135,2,Smell doesn't last for more than an hour. Waste of luxury money.
+REV-00060,PROD-116,4,Very satisfied with my purchase. Fast delivery too!
+REV-00061,PROD-105,1,Product is good but shipping took forever.
+REV-00062,PROD-141,5,Amazing fragrance! Smells absolutely premium.
+REV-00063,PROD-103,1,Received with a damaged box and leaked bottle.
+REV-00064,PROD-104,1,Disappointed with the delivery time. It took weeks to arrive.
+REV-00065,PROD-022,1,Not worth the premium cost. Very disappointed.
+REV-00066,PROD-108,5,"Great value for money, highly recommended."
+REV-00067,PROD-038,2,Extremely delayed delivery! Still waiting after 10 days.
+REV-00068,PROD-138,4,Will definitely buy this again. Beautiful packaging.
+REV-00069,PROD-071,5,"Nice floral notes, lasts all day long."
+REV-00070,PROD-099,2,"Bad logistics, package arrived very late."
+REV-00071,PROD-110,2,Not worth the premium cost. Very disappointed.
+REV-00072,PROD-009,4,"Love this scent, perfect for everyday use."
+REV-00073,PROD-023,4,"Love this scent, perfect for everyday use."
+REV-00074,PROD-069,4,"Love this scent, perfect for everyday use."
+REV-00075,PROD-066,1,Disappointed with the delivery time. It took weeks to arrive.
+REV-00076,PROD-033,4,"Nice floral notes, lasts all day long."
+REV-00077,PROD-138,5,Will definitely buy this again. Beautiful packaging.
+REV-00078,PROD-049,5,Very satisfied with my purchase. Fast delivery too!
+REV-00079,PROD-150,4,"Great value for money, highly recommended."
+REV-00080,PROD-029,4,Amazing fragrance! Smells absolutely premium.
+REV-00081,PROD-032,5,"Love this scent, perfect for everyday use."
+REV-00082,PROD-080,4,"Love this scent, perfect for everyday use."
+REV-00083,PROD-032,4,Very satisfied with my purchase. Fast delivery too!
+REV-00084,PROD-031,1,"Bad logistics, package arrived very late."
+REV-00085,PROD-097,4,Will definitely buy this again. Beautiful packaging.
+REV-00086,PROD-112,5,"Love this scent, perfect for everyday use."
+REV-00087,PROD-086,2,Received with a damaged box and leaked bottle.
+REV-00088,PROD-010,1,Stock shortage made me wait for 2 weeks.
+REV-00089,PROD-084,4,"Great value for money, highly recommended."
+REV-00090,PROD-059,1,Not worth the premium cost. Very disappointed.
+REV-00091,PROD-145,5,Amazing fragrance! Smells absolutely premium.
+REV-00092,PROD-027,4,"Nice floral notes, lasts all day long."
+REV-00093,PROD-133,4,"Great value for money, highly recommended."
+REV-00094,PROD-100,4,Very satisfied with my purchase. Fast delivery too!
+REV-00095,PROD-146,5,"Great value for money, highly recommended."
+REV-00096,PROD-002,4,"Nice floral notes, lasts all day long."
+REV-00097,PROD-056,1,Extremely delayed delivery! Still waiting after 10 days.
+REV-00098,PROD-073,4,"Nice floral notes, lasts all day long."
+REV-00099,PROD-078,4,"Love this scent, perfect for everyday use."
+REV-00100,PROD-108,4,"Nice floral notes, lasts all day long."
+REV-00101,PROD-028,2,Disappointed with the delivery time. It took weeks to arrive.
+REV-00102,PROD-008,4,"Great value for money, highly recommended."
+REV-00103,PROD-102,4,"Great value for money, highly recommended."
+REV-00104,PROD-059,4,"Love this scent, perfect for everyday use."
+REV-00105,PROD-067,2,Received with a damaged box and leaked bottle.
+REV-00106,PROD-121,2,Extremely delayed delivery! Still waiting after 10 days.
+REV-00107,PROD-033,4,Amazing fragrance! Smells absolutely premium.
+REV-00108,PROD-005,5,"Nice floral notes, lasts all day long."
+REV-00109,PROD-049,5,"Love this scent, perfect for everyday use."
+REV-00110,PROD-031,1,Disappointed with the delivery time. It took weeks to arrive.
+REV-00111,PROD-106,4,"Nice floral notes, lasts all day long."
+REV-00112,PROD-084,1,Smell doesn't last for more than an hour. Waste of luxury money.
+REV-00113,PROD-101,2,"Bad logistics, package arrived very late."
+REV-00114,PROD-140,2,Disappointed with the delivery time. It took weeks to arrive.
+REV-00115,PROD-030,5,Amazing fragrance! Smells absolutely premium.
+REV-00116,PROD-114,4,"Great value for money, highly recommended."
+REV-00117,PROD-044,2,"Bad logistics, package arrived very late."
+REV-00118,PROD-001,1,"The 40% discount seemed like a pricing trick, not worth it."
+REV-00119,PROD-066,2,Stock shortage made me wait for 2 weeks.
+REV-00120,PROD-138,5,Very satisfied with my purchase. Fast delivery too!
+REV-00121,PROD-112,4,"Nice floral notes, lasts all day long."
+REV-00122,PROD-101,2,Order delayed. The customer service said it was out of stock.
+REV-00123,PROD-026,1,"It's okay, but nothing special."
+REV-00124,PROD-046,1,Product is good but shipping took forever.
+REV-00125,PROD-105,1,"Bad logistics, package arrived very late."
+REV-00126,PROD-117,5,Amazing fragrance! Smells absolutely premium.
+REV-00127,PROD-094,4,"Nice floral notes, lasts all day long."
+REV-00128,PROD-122,2,Received with a damaged box and leaked bottle.
+REV-00129,PROD-132,4,"Nice floral notes, lasts all day long."
+REV-00130,PROD-036,4,Very satisfied with my purchase. Fast delivery too!
+REV-00131,PROD-095,4,Very satisfied with my purchase. Fast delivery too!
+REV-00132,PROD-126,5,"Love this scent, perfect for everyday use."
+REV-00133,PROD-101,2,Stock shortage made me wait for 2 weeks.
+REV-00134,PROD-111,4,"Love this scent, perfect for everyday use."
+REV-00135,PROD-101,1,Stock shortage made me wait for 2 weeks.
+REV-00136,PROD-032,5,Amazing fragrance! Smells absolutely premium.
+REV-00137,PROD-035,4,"Great value for money, highly recommended."
+REV-00138,PROD-106,4,"Great value for money, highly recommended."
+REV-00139,PROD-139,1,Overpriced for this quality. Smells like a cheap copy.
+REV-00140,PROD-005,4,"Nice floral notes, lasts all day long."
+REV-00141,PROD-111,4,"Great value for money, highly recommended."
+REV-00142,PROD-097,5,Will definitely buy this again. Beautiful packaging.
+REV-00143,PROD-076,2,Product is good but shipping took forever.
+REV-00144,PROD-110,1,Overpriced for this quality. Smells like a cheap copy.
+REV-00145,PROD-040,5,"Great value for money, highly recommended."
+REV-00146,PROD-096,4,Very satisfied with my purchase. Fast delivery too!
+REV-00147,PROD-072,5,Will definitely buy this again. Beautiful packaging.
+REV-00148,PROD-022,4,Will definitely buy this again. Beautiful packaging.
+REV-00149,PROD-068,2,Received with a damaged box and leaked bottle.
+REV-00150,PROD-110,2,Not worth the premium cost. Very disappointed.
+REV-00151,PROD-038,5,Very satisfied with my purchase. Fast delivery too!
+REV-00152,PROD-142,4,"Nice floral notes, lasts all day long."
+REV-00153,PROD-031,1,"Bad logistics, package arrived very late."
+REV-00154,PROD-006,5,"Nice floral notes, lasts all day long."
+REV-00155,PROD-120,5,Very satisfied with my purchase. Fast delivery too!
+REV-00156,PROD-114,4,Amazing fragrance! Smells absolutely premium.
+REV-00157,PROD-138,5,Very satisfied with my purchase. Fast delivery too!
+REV-00158,PROD-033,1,"It's okay, but nothing special."
+REV-00159,PROD-015,2,Stock shortage made me wait for 2 weeks.
+REV-00160,PROD-036,4,"Nice floral notes, lasts all day long."
+REV-00161,PROD-109,5,"Great value for money, highly recommended."
+REV-00162,PROD-062,1,Not worth the premium cost. Very disappointed.
+REV-00163,PROD-043,5,Will definitely buy this again. Beautiful packaging.
+REV-00164,PROD-009,5,"Great value for money, highly recommended."
+REV-00165,PROD-109,5,"Love this scent, perfect for everyday use."
+REV-00166,PROD-086,2,Smell doesn't last for more than an hour. Waste of luxury money.
+REV-00167,PROD-001,1,Received with a damaged box and leaked bottle.
+REV-00168,PROD-072,4,"Love this scent, perfect for everyday use."
+REV-00169,PROD-118,5,Amazing fragrance! Smells absolutely premium.
+REV-00170,PROD-147,1,"The 40% discount seemed like a pricing trick, not worth it."
+REV-00171,PROD-077,5,Very satisfied with my purchase. Fast delivery too!
+REV-00172,PROD-111,2,"The 40% discount seemed like a pricing trick, not worth it."
+REV-00173,PROD-036,4,Will definitely buy this again. Beautiful packaging.
+REV-00174,PROD-104,5,"Nice floral notes, lasts all day long."
+REV-00175,PROD-112,4,Amazing fragrance! Smells absolutely premium.
+REV-00176,PROD-107,5,Amazing fragrance! Smells absolutely premium.
+REV-00177,PROD-057,5,"Great value for money, highly recommended."
+REV-00178,PROD-041,4,"Love this scent, perfect for everyday use."
+REV-00179,PROD-072,5,"Love this scent, perfect for everyday use."
+REV-00180,PROD-117,4,"Great value for money, highly recommended."
+REV-00181,PROD-034,2,Overpriced for this quality. Smells like a cheap copy.
+REV-00182,PROD-091,5,"Nice floral notes, lasts all day long."
+REV-00183,PROD-138,5,Amazing fragrance! Smells absolutely premium.
+REV-00184,PROD-090,5,Very satisfied with my purchase. Fast delivery too!
+REV-00185,PROD-033,4,Amazing fragrance! Smells absolutely premium.
+REV-00186,PROD-111,5,"Love this scent, perfect for everyday use."
+REV-00187,PROD-136,4,Very satisfied with my purchase. Fast delivery too!
+REV-00188,PROD-113,5,Will definitely buy this again. Beautiful packaging.
+REV-00189,PROD-051,2,Overpriced for this quality. Smells like a cheap copy.
+REV-00190,PROD-129,4,"Great value for money, highly recommended."
+REV-00191,PROD-116,5,Will definitely buy this again. Beautiful packaging.
+REV-00192,PROD-120,1,"It's okay, but nothing special."
+REV-00193,PROD-077,4,Very satisfied with my purchase. Fast delivery too!
+REV-00194,PROD-026,2,"It's okay, but nothing special."
+REV-00195,PROD-102,5,Very satisfied with my purchase. Fast delivery too!
+REV-00196,PROD-147,1,Not worth the premium cost. Very disappointed.
+REV-00197,PROD-061,4,"Love this scent, perfect for everyday use."
+REV-00198,PROD-062,2,Smell doesn't last for more than an hour. Waste of luxury money.
+REV-00199,PROD-040,5,"Nice floral notes, lasts all day long."
+REV-00200,PROD-098,4,Amazing fragrance! Smells absolutely premium.
+REV-00201,PROD-144,4,"Love this scent, perfect for everyday use."
+REV-00202,PROD-123,1,Not worth the premium cost. Very disappointed.
+REV-00203,PROD-015,2,Order delayed. The customer service said it was out of stock.
+REV-00204,PROD-129,1,Product is good but shipping took forever.
+REV-00205,PROD-125,4,"Nice floral notes, lasts all day long."
+REV-00206,PROD-138,4,Amazing fragrance! Smells absolutely premium.
+REV-00207,PROD-136,4,Amazing fragrance! Smells absolutely premium.
+REV-00208,PROD-085,2,"Bad logistics, package arrived very late."
+REV-00209,PROD-121,1,Extremely delayed delivery! Still waiting after 10 days.
+REV-00210,PROD-042,4,Amazing fragrance! Smells absolutely premium.
+REV-00211,PROD-128,5,Very satisfied with my purchase. Fast delivery too!
+REV-00212,PROD-111,4,Will definitely buy this again. Beautiful packaging.
+REV-00213,PROD-002,5,"Great value for money, highly recommended."
+REV-00214,PROD-071,5,"Great value for money, highly recommended."
+REV-00215,PROD-004,1,Disappointed with the delivery time. It took weeks to arrive.
+REV-00216,PROD-085,2,Disappointed with the delivery time. It took weeks to arrive.
+REV-00217,PROD-004,2,Order delayed. The customer service said it was out of stock.
+REV-00218,PROD-043,5,Amazing fragrance! Smells absolutely premium.
+REV-00219,PROD-078,2,Overpriced for this quality. Smells like a cheap copy.
+REV-00220,PROD-138,4,"Love this scent, perfect for everyday use."
+REV-00221,PROD-081,4,Amazing fragrance! Smells absolutely premium.
+REV-00222,PROD-093,5,Will definitely buy this again. Beautiful packaging.
+REV-00223,PROD-129,1,"Bad logistics, package arrived very late."
+REV-00224,PROD-026,5,Amazing fragrance! Smells absolutely premium.
+REV-00225,PROD-071,4,Very satisfied with my purchase. Fast delivery too!
+REV-00226,PROD-132,4,"Nice floral notes, lasts all day long."
+REV-00227,PROD-058,4,"Great value for money, highly recommended."
+REV-00228,PROD-010,1,Extremely delayed delivery! Still waiting after 10 days.
+REV-00229,PROD-109,5,"Nice floral notes, lasts all day long."
+REV-00230,PROD-079,4,Amazing fragrance! Smells absolutely premium.
+REV-00231,PROD-128,4,Very satisfied with my purchase. Fast delivery too!
+REV-00232,PROD-131,4,"Great value for money, highly recommended."
+REV-00233,PROD-136,4,Amazing fragrance! Smells absolutely premium.
+REV-00234,PROD-070,1,"It's okay, but nothing special."
+REV-00235,PROD-035,5,"Great value for money, highly recommended."
+REV-00236,PROD-026,5,Amazing fragrance! Smells absolutely premium.
+REV-00237,PROD-049,1,"The 40% discount seemed like a pricing trick, not worth it."
+REV-00238,PROD-046,2,Extremely delayed delivery! Still waiting after 10 days.
+REV-00239,PROD-093,5,"Love this scent, perfect for everyday use."
+REV-00240,PROD-025,1,Overpriced for this quality. Smells like a cheap copy.
+REV-00241,PROD-068,1,Not worth the premium cost. Very disappointed.
+REV-00242,PROD-135,1,Not worth the premium cost. Very disappointed.
+REV-00243,PROD-044,2,Disappointed with the delivery time. It took weeks to arrive.
+REV-00244,PROD-146,2,Stock shortage made me wait for 2 weeks.
+REV-00245,PROD-006,2,Smell doesn't last for more than an hour. Waste of luxury money.
+REV-00246,PROD-019,5,Amazing fragrance! Smells absolutely premium.
+REV-00247,PROD-140,1,Product is good but shipping took forever.
+REV-00248,PROD-001,4,"Love this scent, perfect for everyday use."
+REV-00249,PROD-034,1,Received with a damaged box and leaked bottle.
+REV-00250,PROD-036,5,"Great value for money, highly recommended."
+REV-00251,PROD-094,5,Very satisfied with my purchase. Fast delivery too!
+REV-00252,PROD-023,4,Very satisfied with my purchase. Fast delivery too!
+REV-00253,PROD-052,2,"The 40% discount seemed like a pricing trick, not worth it."
+REV-00254,PROD-139,5,Very satisfied with my purchase. Fast delivery too!
+REV-00255,PROD-123,1,"The 40% discount seemed like a pricing trick, not worth it."
+REV-00256,PROD-019,5,"Great value for money, highly recommended."
+REV-00257,PROD-097,4,Will definitely buy this again. Beautiful packaging.
+REV-00258,PROD-088,2,Extremely delayed delivery! Still waiting after 10 days.
+REV-00259,PROD-016,4,"Nice floral notes, lasts all day long."
+REV-00260,PROD-078,4,"Nice floral notes, lasts all day long."
+REV-00261,PROD-127,2,Extremely delayed delivery! Still waiting after 10 days.
+REV-00262,PROD-052,1,Smell doesn't last for more than an hour. Waste of luxury money.
+REV-00263,PROD-033,4,Will definitely buy this again. Beautiful packaging.
+REV-00264,PROD-127,2,Product is good but shipping took forever.
+REV-00265,PROD-014,4,Amazing fragrance! Smells absolutely premium.
+REV-00266,PROD-108,5,Very satisfied with my purchase. Fast delivery too!
+REV-00267,PROD-042,5,"Great value for money, highly recommended."
+REV-00268,PROD-028,1,Extremely delayed delivery! Still waiting after 10 days.
+REV-00269,PROD-100,5,Amazing fragrance! Smells absolutely premium.
+REV-00270,PROD-084,4,"Nice floral notes, lasts all day long."
+REV-00271,PROD-100,5,Very satisfied with my purchase. Fast delivery too!
+REV-00272,PROD-147,1,Overpriced for this quality. Smells like a cheap copy.
+REV-00273,PROD-147,1,Overpriced for this quality. Smells like a cheap copy.
+REV-00274,PROD-018,1,Not worth the premium cost. Very disappointed.
+REV-00275,PROD-084,1,Not worth the premium cost. Very disappointed.
+REV-00276,PROD-002,2,Overpriced for this quality. Smells like a cheap copy.
+REV-00277,PROD-077,4,Very satisfied with my purchase. Fast delivery too!
+REV-00278,PROD-073,4,"Nice floral notes, lasts all day long."
+REV-00279,PROD-113,5,Will definitely buy this again. Beautiful packaging.
+REV-00280,PROD-080,4,"Nice floral notes, lasts all day long."
+REV-00281,PROD-100,5,"Nice floral notes, lasts all day long."
+REV-00282,PROD-105,5,"Great value for money, highly recommended."
+REV-00283,PROD-005,4,"Great value for money, highly recommended."
+REV-00284,PROD-076,1,"Bad logistics, package arrived very late."
+REV-00285,PROD-001,1,Received with a damaged box and leaked bottle.
+REV-00286,PROD-043,5,"Love this scent, perfect for everyday use."
+REV-00287,PROD-105,2,Disappointed with the delivery time. It took weeks to arrive.
+REV-00288,PROD-128,5,"Nice floral notes, lasts all day long."
+REV-00289,PROD-091,5,Very satisfied with my purchase. Fast delivery too!
+REV-00290,PROD-116,5,"Love this scent, perfect for everyday use."
+REV-00291,PROD-140,1,Stock shortage made me wait for 2 weeks.
+REV-00292,PROD-029,4,"Great value for money, highly recommended."
+REV-00293,PROD-024,5,Will definitely buy this again. Beautiful packaging.
+REV-00294,PROD-008,5,Amazing fragrance! Smells absolutely premium.
+REV-00295,PROD-025,1,Not worth the premium cost. Very disappointed.
+REV-00296,PROD-008,5,"Great value for money, highly recommended."
+REV-00297,PROD-098,1,"The 40% discount seemed like a pricing trick, not worth it."
+REV-00298,PROD-016,4,"Great value for money, highly recommended."
+REV-00299,PROD-137,5,"Nice floral notes, lasts all day long."
+REV-00300,PROD-103,5,Amazing fragrance! Smells absolutely premium.
